@@ -10,7 +10,7 @@
 
 * [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/wikis/T-Vault/Cahier-des-charges)
 * [Spécifications détaillées](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/wikis/T-Vault/Sp%C3%A9cifications-d%C3%A9taill%C3%A9es)
-* [Planning Gantt]()
+* [Planning Gantt](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/raw/main/doc/Analyse/T-Vault.png?ref_type=heads)
 
 ## Conception
 
