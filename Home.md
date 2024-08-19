@@ -14,7 +14,7 @@
 
 ## Conception
 
-* [Logo](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/raw/main/doc/Conception/Logo/logo.png?ref_type=heads&inline=false)
+* [Logos](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/tree/main/doc/Conception/Logo?ref_type=heads)
 * [Maquettes / Mockups]()
 * [Schéma de classes]() _Si pertinent_
 * [Diagramme de séquences]() _Si pertinent_
