@@ -8,7 +8,7 @@
 
 ## Analyse
 
-* [Cahier des charges]()
+* [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/wikis/T-Vault/Cahier-des-charges)
 * [Spécifications détaillées]()
 * [Planning Gantt]()
 
