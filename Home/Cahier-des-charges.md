@@ -13,7 +13,7 @@
 
 ## Contexte du projet
 
-Dans le cadre du module “3281.1 Projet P3 HES été IL” de 3e année, nous avons l’opportunité de développer une application portant sur un sujet libre en utilisant une technologie de notre choix. Cette application intitulée “T-Vault” sera destinée à la plateforme mobile et aura pour but de simplifier la sauvegarde de souvenirs de voyage.
+Dans le cadre du module “3281.1 Projet P3 HES été IL” de 3e année, nous avons l’opportunité de développer une application portant sur un sujet libre en utilisant une technologie de notre choix. Cette application intitulée “T-Vault” sera destinée aux plateformes mobiles et aura pour but de simplifier la sauvegarde de souvenirs de voyage.
 
 L’objectif principal est de permettre aux utilisateurs de créer des journaux de voyages et de sauvegarder facilement leurs souvenirs de vacances. L'application offrira la possibilité de créer un voyage en indiquant la destination et le nombre de jours, puis d'y ajouter des photos et des textes au quotidien.
 
