@@ -15,7 +15,8 @@
 ## Conception
 
 * [Logos](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/tree/main/doc/Conception/Logo?ref_type=heads)
-* [Maquettes / Mockups]()
+* [Maquette](https://www.figma.com/design/kWm4X0Pnm2K1AMXDgZWdte/T-Vault?node-id=0-1&t=s3SpIuAAUbuyug4B-1)
+* [Prototype interactif](https://www.figma.com/proto/kWm4X0Pnm2K1AMXDgZWdte/T-Vault?page-id=0%3A1&node-id=1-4&viewport=-743%2C93%2C0.42&t=n0uTaUAy7PKy2TNW-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A4&show-proto-sidebar=1)
 * [Schéma de classes]() _Si pertinent_
 * [Diagramme de séquences]() _Si pertinent_
 
