@@ -25,5 +25,8 @@ Nous allons développer une application mobile en utilisant le framework  « Rea
 - Permet aux personnes ayant les droits de consulter l’album du voyage sans le modifier
 
 ### Possibilité de noté sur une carte du monde les pays visités.  
-- Les pays non visités en gris et les pays visités colorés.  
+- Les pays non visités en gris et les pays visités colorés. 
 
+## Technologies
+Nous allons utiliser React Native (en JavaScript) pour pouvoir proposer l'application sur Android et iOS avec la même base de code.
+En ce qui concerne le stockage des données et la gestion des utilisateurs, nous allons utiliser Firebase, qui est un service de Google, pour des raisons de simplicité (l'outil propose un SDK pour React Native qui est abouti) et de sécurité. De plus, ce service est gratuit lors du développement de notre application.
