@@ -28,4 +28,4 @@
 * [Exécutable final]()
 * [Manuel utilisateur]()
 * [Manuel développeur]()
-* [Références]()
+* [Références](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/wikis/Home/R%C3%A9f%C3%A9rences)
