@@ -1,5 +1,5 @@
 ### Références
 Voici les diverses ressources consultées et utilisées pour la création de l'application T-Vault.\
-L'intelligence artificielle a été sollicitée pour certaines parties du code. 
+Pour optimiser certaines sections du code, nous avons utilisé des outils d'intelligence artificielle pour obtenir des recommandations et des exemples, que nous avons ensuite adaptés aux besoins spécifiques du projet. 
 - [ChatGpt](https://chatgpt.com)
 - [GitHub Copilot](https://github.com/features/copilot)
