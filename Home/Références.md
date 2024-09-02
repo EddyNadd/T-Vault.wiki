@@ -5,4 +5,4 @@ Pour optimiser certaines sections du code, nous avons utilisé des outils d'inte
 - [GitHub Copilot](https://github.com/features/copilot)
 - [React Native Firebase Authentication with Expo Router - Simon Grimm](https://www.youtube.com/watch?v=BsOik6ycGqk)
 - [Google autocomplete](https://www.youtube.com/watch?v=-ilENWc2kNA)
-- [Vidéo tabbar et cartes composants)(https://www.youtube.com/watch?v=K6OJP0s5VDQ)
+- [Vidéo tabbar et cartes composants](https://www.youtube.com/watch?v=K6OJP0s5VDQ)
