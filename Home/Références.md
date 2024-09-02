@@ -6,5 +6,6 @@ Pour optimiser certaines sections du code, nous avons utilisé des outils d'inte
 - [React Native Firebase Authentication with Expo Router - Simon Grimm](https://www.youtube.com/watch?v=BsOik6ycGqk)
 - [Google autocomplete](https://www.youtube.com/watch?v=-ilENWc2kNA)
 - [Vidéo tabbar et cartes composants](https://www.youtube.com/watch?v=K6OJP0s5VDQ)
+- [Github forum problème uploading d'images](https://github.com/firebase/firebase-js-sdk/issues/5848)
 
 Toutes les librairies que nous avons utilisées (voir manuel dev) possèdent des documentations que nous avons utilisées pour créer notre application.
