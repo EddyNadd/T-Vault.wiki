@@ -23,7 +23,7 @@
 
 ## Délivrables
 
-* [Slides]()
+* [Slides](https://www.canva.com/design/DAGPls0jW_U/a5PKZ7Zr--1jn3yjskxvzQ/edit?utm_content=DAGPls0jW_U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * [Vidéo de démonstration]()
 * [Exécutable final]()
 * [Manuel utilisateur](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/blob/main/doc/Manuel_Utilisateur/Manuel%20Utilisateur.pdf?ref_type=heads)
