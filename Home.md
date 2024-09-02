@@ -26,6 +26,6 @@
 * [Slides]()
 * [Vidéo de démonstration]()
 * [Exécutable final]()
-* [Manuel utilisateur]()
-* [Manuel développeur]()
+* [Manuel utilisateur](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/blob/main/doc/Manuel_Utilisateur/Manuel%20Utilisateur.pdf?ref_type=heads)
+* [Manuel développeur](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/blob/main/doc/Manuel_Developpeur/Manuel%20d%C3%A9veloppeur%20.pdf?ref_type=heads)
 * [Références](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/wikis/Home/R%C3%A9f%C3%A9rences)
