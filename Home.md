@@ -8,8 +8,8 @@
 
 ## Analyse
 
-* [Cahier des charges](./Home/Cahier-des-charges)
-* [Spécifications détaillées](./Home/Spécifications-détaillées)
+* [Cahier des charges](https://github.com/EddyNadd/T-Vault/wiki/Cahier-des-charges)
+* [Spécifications détaillées](https://github.com/EddyNadd/T-Vault/wiki/Sp%C3%A9cifications-d%C3%A9taill%C3%A9es)
 * [Planning Gantt](https://github.com/EddyNadd/T-Vault/blob/main/doc/Analyse/T-Vault.png)
 
 ## Conception
@@ -28,4 +28,4 @@
 * [Exécutable final (non disponible pour le moment)](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-3/3281.1-projet-p3-hes-ete-il/g4/t-vault/-/releases/V1)
 * [Manuel utilisateur](https://github.com/EddyNadd/T-Vault/blob/main/doc/Manuel_Utilisateur/Manuel%20Utilisateur.pdf)
 * [Manuel développeur](https://github.com/EddyNadd/T-Vault/blob/main/doc/Manuel_Developpeur/Manuel%20d%C3%A9veloppeur%20.pdf)
-* [Références](./Home/Références)
+* [Références](https://github.com/EddyNadd/T-Vault/wiki/R%C3%A9f%C3%A9rences)
